@@ -1,0 +1,31 @@
+/* Minimal visual styling for the testbed. Classes here are deliberately not
+   relied upon by the locator strategy; they only affect presentation. */
+body {
+  font-family: system-ui, sans-serif;
+  margin: 1rem;
+  background: #f7f8fa;
+  color: #1a1a1a;
+}
+h1 { color: #0b3d91; }
+x-app-shell, x-nav-section, x-item-card, x-closed-vault, x-alert-host {
+  display: block;
+  margin: 0.5rem 0;
+  padding: 0.25rem;
+}
+button {
+  min-width: 10rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border: 1px solid #333;
+  background: #ffffff;
+}
+button:focus-visible {
+  outline: 3px solid #0b3d91;
+  outline-offset: 2px;
+}
+.fallback-region {
+  border: 1px dashed #888;
+  padding: 0.5rem;
+  margin-top: 1rem;
+}

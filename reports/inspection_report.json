@@ -1,0 +1,869 @@
+{
+  "testbedUrl": "http://127.0.0.1:54547/index.html",
+  "openTraversal": {
+    "status": "found",
+    "target": {
+      "nodeType": 1,
+      "nodeName": "BUTTON",
+      "localName": "button",
+      "isConnected": true,
+      "role": "button",
+      "ariaLabel": "Approve transfer request",
+      "testid": "deep-target",
+      "name": "Approve transfer request",
+      "bounds": {
+        "x": 129.265625,
+        "y": 165.875,
+        "width": 65.65625,
+        "height": 21
+      },
+      "shadowHost": true,
+      "shadowRootMode": "closed-or-absent",
+      "matchReasons": [
+        "data-testid match",
+        "role match: button",
+        "name match"
+      ]
+    },
+    "traversalPath": [
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "HTML",
+          "localName": "html",
+          "isConnected": true,
+          "role": null,
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720
+          },
+          "shadowHost": true,
+          "shadowRootMode": "closed-or-absent"
+        },
+        "level": 1,
+        "shadowBoundary": "closed-or-absent"
+      },
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "BODY",
+          "localName": "body",
+          "isConnected": true,
+          "role": null,
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": {
+            "x": 16,
+            "y": 16,
+            "width": 1248,
+            "height": 688
+          },
+          "shadowHost": true,
+          "shadowRootMode": "closed-or-absent"
+        },
+        "level": 2,
+        "shadowBoundary": "closed-or-absent"
+      },
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "X-APP-SHELL",
+          "localName": "x-app-shell",
+          "isConnected": true,
+          "role": null,
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": {
+            "x": 16,
+            "y": 159.875,
+            "width": 1248,
+            "height": 31
+          },
+          "shadowHost": true,
+          "shadowRootMode": "open"
+        },
+        "level": 3,
+        "shadowBoundary": "open"
+      },
+      {
+        "node": {
+          "nodeType": 11,
+          "nodeName": "#document-fragment",
+          "localName": null,
+          "isConnected": true,
+          "role": "document-fragment",
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": null,
+          "shadowHost": false,
+          "shadowRootMode": null
+        },
+        "level": 4,
+        "shadowBoundary": null
+      },
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "X-NAV-SECTION",
+          "localName": "x-nav-section",
+          "isConnected": true,
+          "role": null,
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": {
+            "x": 20,
+            "y": 163.875,
+            "width": 174.921875,
+            "height": 21
+          },
+          "shadowHost": true,
+          "shadowRootMode": "open"
+        },
+        "level": 5,
+        "shadowBoundary": "open"
+      },
+      {
+        "node": {
+          "nodeType": 11,
+          "nodeName": "#document-fragment",
+          "localName": null,
+          "isConnected": true,
+          "role": "document-fragment",
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": null,
+          "shadowHost": false,
+          "shadowRootMode": null
+        },
+        "level": 6,
+        "shadowBoundary": null
+      },
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "X-ITEM-CARD",
+          "localName": "x-item-card",
+          "isConnected": true,
+          "role": null,
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": {
+            "x": 20,
+            "y": 163.875,
+            "width": 174.921875,
+            "height": 21
+          },
+          "shadowHost": true,
+          "shadowRootMode": "open"
+        },
+        "level": 7,
+        "shadowBoundary": "open"
+      },
+      {
+        "node": {
+          "nodeType": 11,
+          "nodeName": "#document-fragment",
+          "localName": null,
+          "isConnected": true,
+          "role": "document-fragment",
+          "ariaLabel": null,
+          "testid": null,
+          "name": null,
+          "bounds": null,
+          "shadowHost": false,
+          "shadowRootMode": null
+        },
+        "level": 8,
+        "shadowBoundary": null
+      },
+      {
+        "node": {
+          "nodeType": 1,
+          "nodeName": "BUTTON",
+          "localName": "button",
+          "isConnected": true,
+          "role": "button",
+          "ariaLabel": "Approve transfer request",
+          "testid": "deep-target",
+          "name": "Approve transfer request",
+          "bounds": {
+            "x": 129.265625,
+            "y": 165.875,
+            "width": 65.65625,
+            "height": 21
+          },
+          "shadowHost": true,
+          "shadowRootMode": "closed-or-absent"
+        },
+        "level": 9,
+        "shadowBoundary": "closed-or-absent"
+      }
+    ],
+    "boundaries": [
+      {
+        "host": "x-app-shell",
+        "mode": "open",
+        "pierceable": true
+      },
+      {
+        "host": "x-closed-vault",
+        "mode": "closed-or-absent",
+        "pierceable": false
+      },
+      {
+        "host": "x-alert-host",
+        "mode": "open",
+        "pierceable": true
+      },
+      {
+        "host": "x-nav-section",
+        "mode": "open",
+        "pierceable": true
+      },
+      {
+        "host": "x-item-card",
+        "mode": "open",
+        "pierceable": true
+      }
+    ],
+    "confidence": "high",
+    "diagnostics": [
+      {
+        "level": "info",
+        "message": "traversal start",
+        "data": {
+          "rootNode": {
+            "nodeType": 9,
+            "nodeName": "#document",
+            "localName": null,
+            "isConnected": true,
+            "role": "document",
+            "ariaLabel": null,
+            "testid": null,
+            "name": null,
+            "bounds": null,
+            "shadowHost": false,
+            "shadowRootMode": null
+          },
+          "criteria": {
+            "testid": "deep-target",
+            "role": "button",
+            "name": "Approve transfer request"
+          }
+        },
+        "at": 1798135155284
+      },
+      {
+        "level": "info",
+        "message": "open shadow root boundary",
+        "data": {
+          "host": "x-app-shell",
+          "mode": "open",
+          "pierceable": true
+        },
+        "at": 1798135155285
+      },
+      {
+        "level": "warn",
+        "message": "shadow host with inaccessible root (closed or absent)",
+        "data": {
+          "host": {
+            "nodeType": 1,
+            "nodeName": "X-CLOSED-VAULT",
+            "localName": "x-closed-vault",
+            "isConnected": true,
+            "role": null,
+            "ariaLabel": null,
+            "testid": null,
+            "name": null,
+            "bounds": {
+              "x": 16,
+              "y": 198.875,
+              "width": 1248,
+              "height": 29
+            },
+            "shadowHost": true,
+            "shadowRootMode": "closed-or-absent"
+          }
+        },
+        "at": 1798135155285
+      },
+      {
+        "level": "info",
+        "message": "open shadow root boundary",
+        "data": {
+          "host": "x-alert-host",
+          "mode": "open",
+          "pierceable": true
+        },
+        "at": 1798135155285
+      },
+      {
+        "level": "info",
+        "message": "open shadow root boundary",
+        "data": {
+          "host": "x-nav-section",
+          "mode": "open",
+          "pierceable": true
+        },
+        "at": 1798135155285
+      },
+      {
+        "level": "info",
+        "message": "open shadow root boundary",
+        "data": {
+          "host": "x-item-card",
+          "mode": "open",
+          "pierceable": true
+        },
+        "at": 1798135155285
+      },
+      {
+        "level": "info",
+        "message": "target matched",
+        "data": {
+          "node": {
+            "nodeType": 1,
+            "nodeName": "BUTTON",
+            "localName": "button",
+            "isConnected": true,
+            "role": "button",
+            "ariaLabel": "Approve transfer request",
+            "testid": "deep-target",
+            "name": "Approve transfer request",
+            "bounds": {
+              "x": 129.265625,
+              "y": 165.875,
+              "width": 65.65625,
+              "height": 21
+            },
+            "shadowHost": true,
+            "shadowRootMode": "closed-or-absent"
+          },
+          "reasons": [
+            "data-testid match",
+            "role match: button",
+            "name match"
+          ]
+        },
+        "at": 1798135155286
+      }
+    ],
+    "errors": [],
+    "criteria": {
+      "testid": "deep-target",
+      "role": "button",
+      "name": "Approve transfer request"
+    },
+    "elapsedMs": 3
+  },
+  "cdpBoundary": {
+    "documentRoot": {
+      "nodeName": "#document",
+      "nodeId": 1
+    },
+    "hostsDiscovered": 3,
+    "openShadowRoots": [
+      {
+        "hostLocalName": "x-app-shell",
+        "hostNodeId": 22,
+        "shadowRootNodeId": 23,
+        "shadowRootType": "open",
+        "shadowChildNodeCount": 1
+      },
+      {
+        "hostLocalName": "x-alert-host",
+        "hostNodeId": 28,
+        "shadowRootNodeId": 29,
+        "shadowRootType": "open",
+        "shadowChildNodeCount": 1
+      }
+    ],
+    "closedShadowRoots": [
+      {
+        "hostLocalName": "x-closed-vault",
+        "hostNodeId": 25,
+        "shadowRootNodeId": 26,
+        "shadowRootType": "closed",
+        "shadowChildNodeCount": 1
+      }
+    ],
+    "pierceProbe": [
+      {
+        "shadowRootNodeId": 23,
+        "response": {}
+      },
+      {
+        "shadowRootNodeId": 26,
+        "response": {}
+      },
+      {
+        "shadowRootNodeId": 29,
+        "response": {}
+      }
+    ],
+    "openPierceableViaPageJS": true,
+    "closedPierceableViaAnyMechanism": false,
+    "limitation": "CDP shadowRoots metadata exposes open vs closed shadow-root boundaries at the privileged level. Ordinary page JS cannot access any shadowRoot (closed returns null, indistinguishable from absent). External CDP in this Chromium build does not return shadow-root children through DOM.requestChildNodes(pierce: true), so closed-root content is not pierceable by any available external mechanism; open-root content is pierceable via ordinary page JS shadowRoot traversal."
+  },
+  "accessibility": {
+    "snapshotRoles": [
+      {
+        "role": "RootWebArea",
+        "name": "Q3 Shadow DOM Accessibility Testbed",
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720
+        },
+        "states": {
+          "focusable": true,
+          "focused": true,
+          "url": "http://127.0.0.1:54547/index.html"
+        }
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720
+        },
+        "states": {}
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 16,
+          "y": 16,
+          "width": 1248,
+          "height": 688
+        },
+        "states": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "/* Q3 Testbed page. Demonstrates nested custom elements with open and closed Shadow DOM roots. Obfuscated host classes are regenerated on every page load. */",
+        "bounds": {
+          "x": 15,
+          "y": 16,
+          "width": 1174,
+          "height": 21
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "/* Q3 Testbed page. Demonstrates nested custom elements with open and closed Shadow DOM roots. Obfuscated host classes are regenerated on every page load. */",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "banner",
+        "name": "",
+        "bounds": {
+          "x": 16,
+          "y": 58.4375,
+          "width": 1248,
+          "height": 85.4375
+        },
+        "states": {}
+      },
+      {
+        "role": "heading",
+        "name": "Shadow DOM Pathfinding Testbed",
+        "bounds": {
+          "x": 16,
+          "y": 58.4375,
+          "width": 1248,
+          "height": 43.0
+        },
+        "states": {
+          "level": 1
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Shadow DOM Pathfinding Testbed",
+        "bounds": {
+          "x": 16,
+          "y": 58.4375,
+          "width": 517.5625,
+          "height": 43.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Shadow DOM Pathfinding Testbed",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "status",
+        "name": "",
+        "bounds": {
+          "x": 16,
+          "y": 122.875,
+          "width": 1248,
+          "height": 21.0
+        },
+        "states": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Deep target: ",
+        "bounds": {
+          "x": 16,
+          "y": 122.875,
+          "width": 91.9375,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Deep target: ",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "code",
+        "name": "",
+        "bounds": {
+          "x": 107.9375,
+          "y": 127.875,
+          "width": 78.625,
+          "height": 15.0
+        },
+        "states": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "deep-target",
+        "bounds": {
+          "x": 107.9375,
+          "y": 127.875,
+          "width": 78.625,
+          "height": 15.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "deep-target",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "StaticText",
+        "name": " inside nested open shadow roots.",
+        "bounds": {
+          "x": 186.5625,
+          "y": 122.875,
+          "width": 241.265625,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": " inside nested open shadow roots.",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "generic",
+        "name": "",
+        "bounds": {
+          "x": 20,
+          "y": 163.875,
+          "width": 1240,
+          "height": 23.0
+        },
+        "states": {}
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 20,
+          "y": 163.875,
+          "width": 174.921875,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 20,
+          "y": 163.875,
+          "width": 174.921875,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 20,
+          "y": 163.875,
+          "width": 109.265625,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Status: pending",
+        "bounds": {
+          "x": 20,
+          "y": 163.875,
+          "width": 109.265625,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Status: pending",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "button",
+        "name": "Approve transfer request",
+        "bounds": {
+          "x": 137.265625,
+          "y": 168.875,
+          "width": 49.65625,
+          "height": 15.0
+        },
+        "states": {
+          "invalid": "false",
+          "focusable": true
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Approve",
+        "bounds": {
+          "x": 136.265625,
+          "y": 168.875,
+          "width": 51.0,
+          "height": 15.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Approve",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "generic",
+        "name": "",
+        "bounds": {
+          "x": 20,
+          "y": 202.875,
+          "width": 1240,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "button",
+        "name": "Reveal secret",
+        "bounds": {
+          "x": 28,
+          "y": 205.875,
+          "width": 41.5,
+          "height": 15.0
+        },
+        "states": {
+          "invalid": "false",
+          "focusable": true
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Reveal",
+        "bounds": {
+          "x": 28,
+          "y": 205.875,
+          "width": 42,
+          "height": 15.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Reveal",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "none",
+        "name": null,
+        "bounds": {
+          "x": 20,
+          "y": 239.875,
+          "width": 1240,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "alert",
+        "name": "",
+        "bounds": {
+          "x": 20,
+          "y": 239.875,
+          "width": 1240,
+          "height": 21.0
+        },
+        "states": {
+          "live": "assertive",
+          "atomic": true,
+          "relevant": "additions text"
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Initial alert: ready",
+        "bounds": {
+          "x": 20,
+          "y": 239.875,
+          "width": 122,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Initial alert: ready",
+        "bounds": null,
+        "states": {}
+      },
+      {
+        "role": "status",
+        "name": "",
+        "bounds": {
+          "x": 25,
+          "y": 289.875,
+          "width": 1230,
+          "height": 21.0
+        },
+        "states": {
+          "live": "polite",
+          "atomic": true,
+          "relevant": "additions text"
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Outside shadows: idle.",
+        "bounds": {
+          "x": 25,
+          "y": 289.875,
+          "width": 157.375,
+          "height": 21.0
+        },
+        "states": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Outside shadows: idle.",
+        "bounds": null,
+        "states": {}
+      }
+    ],
+    "deepTarget": {
+      "role": "button",
+      "name": "Approve transfer request",
+      "bounds": {
+        "x": 137.265625,
+        "y": 168.875,
+        "width": 49.65625,
+        "height": 15.0
+      },
+      "properties": {
+        "invalid": "false",
+        "focusable": true
+      }
+    },
+    "alertRegions": [
+      {
+        "role": "alert",
+        "name": "",
+        "bounds": {
+          "x": 20,
+          "y": 239.875,
+          "width": 1240,
+          "height": 21.0
+        },
+        "properties": {
+          "live": "assertive",
+          "atomic": true,
+          "relevant": "additions text"
+        }
+      }
+    ],
+    "hierarchySample": [
+      {
+        "node": {
+          "role": "button",
+          "name": "Approve transfer request"
+        },
+        "parent": {
+          "role": "none",
+          "name": null
+        }
+      }
+    ],
+    "liveRegionTransition": {
+      "role": "alert",
+      "beforeText": "Initial alert: ready",
+      "afterText": "ALERT: state transition to active",
+      "alertNodesBefore": 1,
+      "alertNodesAfter": 1,
+      "changed": true
+    }
+  },
+  "errors": [],
+  "closedProbeOrdinaryJS": [
+    {
+      "tag": "x-app-shell",
+      "shadowRootBoolean": true,
+      "mode": "open"
+    },
+    {
+      "tag": "x-closed-vault",
+      "shadowRootBoolean": false,
+      "mode": "closed-or-absent"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "found",
+  "confidence": "high",
+  "target": {
+    "role": "button",
+    "name": "Approve transfer request",
+    "bounds": {"x": 120, "y": 150, "width": 140, "height": 36},
+    "states": {"focused": false, "disabled": false, "pressed": false},
+    "evidencePaths": ["rootWebArea > region > button"]
+  },
+  "candidates": [
+    {
+      "role": "button",
+      "name": "Approve transfer request",
+      "bounds": {"x": 120, "y": 150, "width": 140, "height": 36},
+      "states": {"focused": false, "disabled": false, "pressed": false},
+      "matchReasons": [
+        "role=button present in input tree",
+        "accessible name='Approve transfer request' matches target name",
+        "bounds available and nested inside parent region",
+        "states exposed: focused=false, disabled=false, pressed=false"
+      ],
+      "rejectionReasons": []
+    }
+  ],
+  "reasoningSummary": "A single accessibility-tree node exposes role=button and the accessible name 'Approve transfer request', nested inside a region at bounds [120,150,140,36]. All supplied properties corroborate one node; no ambiguity remains.",
+  "evidence": [
+    {"fact": "role=button with name='Approve transfer request' exists in the tree", "source": "rootWebArea > region > button"},
+    {"fact": "node bounds are [120,150,140,36] and lie within the parent region bounds [10,80,420,260]", "source": "button vs region geometry"},
+    {"fact": "states exposed: focused=false, disabled=false, pressed=false", "source": "button node states"}
+  ],
+  "locatorPlan": {
+    "strategy": "accessibility-tree",
+    "primaryKey": ["role", "name"],
+    "secondaryKey": ["bounds", "parentRole"],
+    "fallback": "request-more-data",
+    "requiresRefresh": false
+  },
+  "ambiguities": [],
+  "requestMoreData": false,
+  "alertOrLiveRegion": {
+    "present": true,
+    "role": "alert",
+    "stateTransition": "busy=false on alert node; parent region busy=true",
+    "bounds": {"x": 20, "y": 400, "width": 480, "height": 40}
+  },
+  "prohibitionsHonored": {
+    "noElementIds": true,
+    "noAbsoluteXPath": true,
+    "noTextContentMatching": true,
+    "noCssTagsOrSelectors": true,
+    "noObfuscatedClasses": true,
+    "noHtmlMarkupFallback": true,
+    "noInventedInternals": true
+  }
+}

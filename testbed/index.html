@@ -1,0 +1,36 @@
+/* Q3 Testbed page.
+   Demonstrates nested custom elements with open and closed Shadow DOM roots.
+   Obfuscated host classes are regenerated on every page load.
+*/
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Q3 Shadow DOM Accessibility Testbed</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="testbed-title">Shadow DOM Pathfinding Testbed</h1>
+    <p aria-live="polite" role="status">
+      Deep target: <code>deep-target</code> inside nested open shadow roots.
+    </p>
+  </header>
+
+  <!-- Open shadow root chain: x-app-shell > x-nav-section > x-item-card > button -->
+  <x-app-shell class="host-level-1"></x-app-shell>
+
+  <!-- Closed shadow root: not accessible via element.shadowRoot from page JS -->
+  <x-closed-vault class="host-level-2"></x-closed-vault>
+
+  <!-- Live region for accessibility alert demonstration -->
+  <x-alert-host class="host-level-3"></x-alert-host>
+
+  <div class="fallback-region" aria-live="polite" role="status" id="plain-status">
+    Outside shadows: idle.
+  </div>
+
+  <script type="module" src="components.js"></script>
+</body>
+</html>

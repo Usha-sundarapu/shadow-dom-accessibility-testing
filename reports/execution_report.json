@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-24T18:42:35.587070Z",
+  "environment": {
+    "python": "3.14.0",
+    "pytest": "9.2.0",
+    "playwright": "1.66.1",
+    "browser": "Chromium 161 (headless)",
+    "platform": "win32"
+  },
+  "summary": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "durationSeconds": 17.64,
+    "allPassed": true
+  },
+  "failures": [],
+  "errors": [],
+  "testFiles": [
+    "tests/test_shadow_pathfinder.py",
+    "tests/test_accessibility_locator.py",
+    "tests/test_prompt_constraints.py"
+  ],
+  "artifacts": {
+    "testbed": "testbed/index.html",
+    "locator": "src/shadow_pathfinder.js",
+    "inspector": "src/accessibility_inspector.py",
+    "prompt": "prompts/accessibility_locator_system_prompt.md",
+    "exampleInput": "prompts/example_accessibility_input.json",
+    "exampleOutput": "prompts/example_expected_output.json",
+    "inspectorReport": "reports/inspection_report.json"
+  }
+}
